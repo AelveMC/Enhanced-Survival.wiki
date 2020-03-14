@@ -25,11 +25,5 @@ Check out each page for more information about the specific features.
 ## Incompatibilities ##
 The main incompatibility is likely to come from any other pack that changes the vanilla chest loot tables. Other issues may arise for conflicting crafting recipes or CustomModelData values, but these are less likely.
 
-## Requirements ##
-- resource pack
-
-Download from:
-(github.com/AelveMC/enhanced-survival/releases/download/v1.0/enhanced-survival.zip)??
-
-
-
+## Download ##
+[Planet Minecraft](https://www.planetminecraft.com/data-pack/enhanced-survival-4510659/)
