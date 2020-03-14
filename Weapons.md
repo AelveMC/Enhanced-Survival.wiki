@@ -1,6 +1,8 @@
 There is a small chance when opening most chests to obtain a powerful weapon, a circlet, or a custom enchanted weapon.
 Some of the powerful weapons have enchantments such as Fortune 10, Efficiency 10, etc.
 
+Note: For the circlets to function, this pack removes the overlay for the carved pumpkin when worn.
+
 ## Custom Enchantments ##
 - Bleed: Wither on target.
 - Holy Smite: Set undead in area on fire and heal you slightly.
