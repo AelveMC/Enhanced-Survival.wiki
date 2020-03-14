@@ -9,7 +9,7 @@ Check out each page for more information about the specific features.
 
 - [Channeling](https://github.com/AelveMC/Enhanced-Survival/wiki/Channeling) - Adds more mobs that can be converted through lightning.
 
-- [Food](https://github.com/AelveMC/Enhanced-Survival/wiki/Food) - Adds a few more craft-able food options.
+- [Food](https://github.com/AelveMC/Enhanced-Survival/wiki/Food) - Adds a bunch more craft-able food options.
 
 - [Gems](https://github.com/AelveMC/Enhanced-Survival/wiki/Gems) - Be rewarded for mining in various biomes.
 
