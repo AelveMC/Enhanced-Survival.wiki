@@ -6,6 +6,8 @@ The first two are quite useful, while the following three are more of a fun chal
 - Elder Guardians. Strike a guardian and it will turn into an elder guardian. Useful for collecting sponges.
 
 
+
+
 - Illusioner. Strike a witch and it will turn into this unused mob.
 
 - Big Slime. Strike a slime and it will grow in size.
