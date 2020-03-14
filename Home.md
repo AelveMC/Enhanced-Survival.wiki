@@ -2,6 +2,8 @@ Welcome to **Enhanced Survival** - a survival-focused datapack for Minecraft ver
 
 I made this pack for my own survival experiences as I was finding certain features and late-game content to be lacking. The aim of this pack is to expand upon survival gameplay and fill in some of those gaps.
 
+This should work on multiplayer, however this is untested.
+
 **_!! Not recommended for hardcore. !!_**
 
 ## Features ##
