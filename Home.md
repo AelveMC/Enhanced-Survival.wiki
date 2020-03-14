@@ -18,9 +18,11 @@ Check out each page for more information about the specific features.
 - [Shrooms](https://github.com/AelveMC/Enhanced-Survival/wiki/Shrooms) - Special craft-able mushrooms that give you crazy effects.
 
 - [Weapons](https://github.com/AelveMC/Enhanced-Survival/wiki/Weapons) - Powerful tools found through loot chests. Contains some custom enchantments.
-
+<br/>
+- [Misc](https://github.com/AelveMC/Enhanced-Survival/wiki/Misc) Nether quartz loot & composter loot.
 
 ## Incompatibilities ##
+The main incompatibility is likely to come from any other pack that changes the vanilla chest loot tables. Other issues may arise for conflicting crafting recipes or CustomModelData values, but these are less likely.
 
 ## Requirements ##
 - resource pack
