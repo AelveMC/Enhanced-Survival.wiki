@@ -3,7 +3,7 @@ Note that the output of these recipes will display as a knowledge_book. Clicking
 
 ## Recipes ##
 ### Eggs ###
-[[https://github.com/AelveMC/Enhanced-Survival/tree/master/github_assets/food/egg_recipe.jpg|alt=egg_recipe]]
+[[https://github.com/AelveMC/Enhanced-Survival/github_assets/food/egg_recipe.png|alt=egg_recipe]]
 
 ### Cheese ###
 Image
