@@ -3,31 +3,31 @@ Note that the output of these recipes will display as a knowledge_book. Clicking
 
 ## Recipes ##
 ### Eggs ###
-[[https://github.com/AelveMC/Enhanced-Survival/github_assets/food/egg_recipe.png|alt=egg_recipe]]
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/egg_recipe.jpg" alt="egg recipe" width="100" height="100">
 
 ### Cheese ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/cheese_recipe.jpg" alt="cheese recipe" width="100" height="100">
 
 ### Pickled Eggs ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/pickled_eggs_recipe.jpg" alt="pickled eggs recipe" width="100" height="100">
 
 ### Dumpling ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/dumpling_recipe.jpg" alt="dumpling recipe" width="100" height="100">
 
 ### Berry Crostata ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/berry_crostata_recipe.jpg" alt="berry crostata recipe" width="100" height="100">
 
 ### Jam ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/jam_recipe.jpg" alt="jam recipe" width="100" height="100">
 
 ### Chocolate Pie ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/pie_chocolate_recipe.jpg" alt="chocolate pie recipe" width="100" height="100">
 
 ### Apple Pie ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/pie_apple_recipe.jpg" alt="apple pie recipe" width="100" height="100">
 
 ### Custard Pie ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/pie_custard_recipe.jpg" alt="custard pie recipe" width="100" height="100">
 
 ### Berry Pie ###
-Image
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/food/pie_berry_recipe.jpg" alt="berry pie recipe" width="100" height="100">
