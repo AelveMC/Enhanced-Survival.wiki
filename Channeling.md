@@ -7,7 +7,7 @@ The first two are quite useful, while the following three are more of a fun chal
 
 <br/>
 
-- Illusioner. Strike a witch and it will turn into this unused mob.
+- Illusioner. Strike a witch and it will turn into this unused mob. Kill it and it will drop Woodlands Mansion loot.
 
 - Big Slime. Strike a slime and it will grow in size.
 
