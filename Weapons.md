@@ -13,6 +13,6 @@ Note: For the circlets to function, this pack removes the overlay for the carved
 - Drop: Mobs have a 100% chance to drop and weapons/armor they are holding.
 - Detonate: Undead explode on hit.
 - Ignition: Sets area on fire.
-- Assassin: Teleports you to target.
+- Assassin: Teleports you to target. Each hit halves target's health.
 - Poison: Poison on target.
 - Reaper: Each hit on an animal drops that animal's loot without killing it.
