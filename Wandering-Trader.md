@@ -1,5 +1,4 @@
 
-***
 Complete overhaul of the Wandering Trader's trades. Increased the amount of the default trades for the same price, and added some better trades for rare items.
 
 ## Full List of Rewards ##
