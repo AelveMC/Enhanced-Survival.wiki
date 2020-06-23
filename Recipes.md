@@ -50,8 +50,5 @@ Wool requires using white dye to dye colored wool white.
 ### Red Sand ###
 <img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/recipes/red_sand.jpg" alt="red sand" width="214" height="110">
 
-### Shulker Shells ###
-<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/recipes/shulker_shell.jpg" alt="shulker shell" width="214" height="110">
-
 ### Soul Sand ###
 <img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/recipes/soulsand.jpg" alt="soulsand" width="214" height="110">
