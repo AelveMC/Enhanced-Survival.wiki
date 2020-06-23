@@ -27,3 +27,25 @@ The main incompatibility is likely to come from any other pack that changes the 
 
 ## Download ##
 [Planet Minecraft](https://www.planetminecraft.com/data-pack/enhanced-survival-4510659/)
+
+##
+## Changelog ##
+### v2.0 ###
+- Upgraded to 1.16 syntax.
+- Increased reliability of custom bow enchantments.
+- Modified probabilities of custom weapons in chest loot.
+- Fortune on granite now gives chance to get more gems.
+- Fixed issue with gems function removing incomplete sets.
+- Fixed typo in village shepherd loot table when loaded by gems function.
+
+- Added 1.16 mobs to be target-able with custom enchantments where applicable.
+- Added custom weapons to bastion loot.
+- Added ability to smelt basalt into blackstone.
+- Added reverse crafting of honeycomb blocks.
+- Added crafting recipe for Soul Soil.
+- Added ability for blast furnaces to convert Netherite gear to scrap
+- Added renewable Dragon Eggs from killing Enderdragon.
+- Improved Illusioners converted from Witches. They now drop Woodland Mansion loot on death, but are more powerful.
+- Overhauled Wandering Trader.
+- Removed crafting recipe for Shulker Shell. Can now buy them from wandering traders.
+
