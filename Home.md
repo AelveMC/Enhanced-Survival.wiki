@@ -45,6 +45,7 @@ The main incompatibility is likely to come from any other pack that changes the 
 - Added crafting recipe for Soul Soil.
 - Added ability for blast furnaces to convert Netherite gear to scrap
 - Added renewable Dragon Eggs from killing Enderdragon.
+- Diamond-based tools keep their custom model data when upgrading to netherite.
 - Improved Illusioners converted from Witches. They now drop Woodland Mansion loot on death, but are more powerful.
 - Overhauled Wandering Trader.
 - Removed crafting recipe for Shulker Shell. Can now buy them from wandering traders.
