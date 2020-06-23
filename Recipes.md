@@ -52,3 +52,9 @@ Wool requires using white dye to dye colored wool white.
 
 ### Soul Sand ###
 <img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/recipes/soulsand.jpg" alt="soulsand" width="214" height="110">
+
+### Soul Soil ###
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/recipes/soul_soil.jpg" alt="soul soil" width="214" height="110">
+
+### Honeycomb ###
+<img src="https://github.com/AelveMC/Enhanced-Survival/blob/master/github_assets/recipes/honeycomb.jpg" alt="honeycomb" width="214" height="110">
