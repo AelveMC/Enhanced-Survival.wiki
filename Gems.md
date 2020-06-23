@@ -5,7 +5,7 @@
 ***
 Gems come in 7 types, each having a group of biomes it can be found in. See below for a list of biomes.
 
-This feature is to incentivise mining in diverse areas.  These gems have a small chance of dropping from granite. 
+This feature is to incentivise mining in diverse areas.  These gems have a small chance of dropping from granite. Using the fortune enchantment will increase the chance of a gem dropping more than 1 of itself.
 
 ## Reward ##
 Hold all seven in your inventory at once at you will be given seven random loot tables. This loot is taken from the game's loot chest files. Each type of loot has equal chance of dropping.
